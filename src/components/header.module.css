@@ -5,7 +5,7 @@
     display: flex;
     background-color: var(--color-primary);
     color: var(--color-text);
-    justify-content: space-between;
+    justify-content: center;
     align-items: center;
     padding: 30px 0;
     width: 100%;
@@ -40,6 +40,7 @@
 
 .nav_list {
     width: auto;
+    padding: 0 40px;
 }
 
 .nav_items {
@@ -79,6 +80,7 @@
     .header_container {
         flex-direction: row;
         align-items: center;
+        justify-content: space-between;
         padding: 20px;
         border-bottom: 2px solid var(--color-secondary);
         width: 100%;

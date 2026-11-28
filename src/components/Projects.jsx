@@ -1,6 +1,7 @@
 import styles from "./projects.module.css";
 import popcornButter from "../assets/popcorn-butter-2.png";
 import devPulse from "../assets/devPluse-image-2.png";
+import rainsStore from "../assets/rains-store.png";
 import whiteWalls from "../assets/whiteWalls-portfolio-2.png";
 
 export default function Projects({ className }) {
@@ -11,7 +12,9 @@ export default function Projects({ className }) {
         <h2 className={styles.project_title}>My Projects</h2>
       </div>
       <div className={styles.project_items}>
-        <a href="https://white-walls-transportation-z8qe.vercel.app/">
+        <a
+          className={styles.link_to_site}
+          href="https://white-walls-transportation-z8qe.vercel.app/">
           <figure className={styles.project_card}>
             <img
               className={styles.project_img}
@@ -25,12 +28,40 @@ export default function Projects({ className }) {
                 Luxury ground transport site with a Brutalist Bold dark
                 aesthetic and crimson accents
               </p>
-              <button className={styles.project_btn}>VISIT SITE</button>
+              <span className={styles.project_btn}>VISIT SITE</span>
             </figcaption>
           </figure>
         </a>
 
-        <a href="http://dev-pulse-mu.vercel.app">
+        <a
+          className={styles.link_to_site}
+          href="https://rains-store.vercel.app">
+          <figure className={styles.project_card}>
+            <img
+              className={styles.project_img}
+              src={rainsStore}
+              alt="ecommerce site"
+            />
+            <figcaption className={styles.project_des}>
+              <p className={styles.des_title}>E-Commerce Site</p>
+              <p className={styles.project_name}>
+                INSPIRES-Custom E-commerce Store
+              </p>
+              <p className={styles.des_para}>
+                A full-stack online store for a Detroit-based brand selling
+                hand-jeweled hats, jackets, socks and ties. Built with React and
+                Supabase, with a secure admin dashboard so the owner can manage
+                products, prices, sales and stock without touching code, and
+                Stripe Checkout for payments.
+              </p>
+              <span className={styles.project_btn}>VISIT SITE</span>
+            </figcaption>
+          </figure>
+        </a>
+
+        <a
+          className={styles.link_to_site}
+          href="http://dev-pulse-mu.vercel.app">
           <figure className={styles.project_card}>
             <img
               className={styles.project_img}
@@ -46,11 +77,13 @@ export default function Projects({ className }) {
                 GitHub activity tracker with live data visualizations and
                 contribution analytics
               </p>
-              <button className={styles.project_btn}>VISIT SITE</button>
+              <span className={styles.project_btn}>VISIT SITE</span>
             </figcaption>
           </figure>
         </a>
-        <a href="http://popcorn-butter.vercel.app">
+        <a
+          className={styles.link_to_site}
+          href="http://popcorn-butter.vercel.app">
           <figure className={styles.project_card}>
             <img
               className={styles.project_img}
@@ -61,9 +94,10 @@ export default function Projects({ className }) {
               <p className={styles.des_title}>REACT . MEDIA . MOVIE PRE-VIEW</p>
               <p className={styles.project_name}>Popcorn Butter</p>
               <p className={styles.des_para}>
-                Touch panel control UI for enterprise AV system management.
+                Movie trailer app for the newest and upcoming releases in
+                theaters and on streaming.
               </p>
-              <button className={styles.project_btn}>VISIT SITE</button>
+              <span className={styles.project_btn}>VISIT SITE</span>
             </figcaption>
           </figure>
         </a>

@@ -1,58 +1,37 @@
-.experties_container {
+.expertise_container {
     width: 100%;
     background-color: var(--color-primary);
     color: var(--color-text);
     padding: 35px 0;
 }
 
-hr {
+.projects_divider {
     border: none;
     border-top: 2px solid rgb(40, 40, 40);
 }
 
-.experties_title {
+.expertise_title {
     padding-top: 30px;
     padding-bottom: 30px;
+    margin-left: 25px;
 }
 
-.projects_experties {
+.projects_expertise {
     display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
     width: 95%;
     margin: 0 auto;
-    gap: 1rem;
-    grid-template-areas: 
-        "item_1 item_2 item_3"
-    ;
+    gap: 24px;
 }
 
-.project_experties_item {
+.project_expertise_item {
     width: 100%;
-    height: 200px;
+    min-height: 200px;
     border-radius: 10px;
-}
-
-.item_1,
-.item_2,
-.item_3 {
     background-color: var(--color-accent);
 }
 
-.item_1 {
-    grid-area: item_1;
-}
-
-.item_2 {
-    grid-area: item_2;
-    width: 100%;
-}
-
-.item_3 {
-    grid-area: item_3;
-    width: 100%;
-}
-
-.experties_icon {
+.expertise_icon {
     margin-top: 20px;
     margin-left: 20px;
     margin-bottom: 20px;
@@ -69,78 +48,5 @@ hr {
     font-size: 0.8rem;
     margin-left: 20px;
     color: var(--color-secondary);
-}
-
-@media (max-width: 900px) {
-    .projects_experties {
-        grid-template-columns: 1fr 1fr;
-    }
-}
-
-@media (max-width: 600px) {
-    .projects_experties {
-        display: block;
-        margin: 0 auto;
-    }
-    hr {
-    border: none;
-    border-top: 2px solid rgb(40, 40, 40);
-}
-
-.experties_title {
-  display: block;
-  margin-left: 20px;
-  margin-bottom: 0;
-  padding: 20px 0;
-}
-
-.experties_div {
-    width: 80%;
-}
-
-.projects_experties {
-  margin: 0 auto;
-  width: 90%;
-}
-
-.project_experties_item {
-  margin: 20px auto;
-}
-
-.item_1,
-.item_2,
-.item_3 {
-    background-color: var(--color-accent);
-}
-
-.item_1 {
-    grid-column: auto;
-   grid-row: auto;
-}
-
-.item_2 {
-    grid-column: auto;
-   grid-row: auto;
-}
-
-.item_3 {
-   grid-column: auto;
-   grid-row: auto;
-}
-
-.experties_icon {
-   grid-column: auto;
-   grid-row: auto;
-}
-
-.item_title {
-   grid-column: auto;
-   grid-row: auto;
-}
-
-.item_des {
-   grid-column: auto;
-   grid-row: auto;
-}
 }
 

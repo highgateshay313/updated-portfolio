@@ -9,7 +9,7 @@ export default function Hero({ className }) {
     <section className={`${styles.hero_container} ${className || ""}`}>
       <div className={styles.hero_div}>
         <h1 className={styles.hero_title}>Crafting interfaces</h1>
-        <span className={styles.hero_span}>that works.</span>
+        <span className={styles.hero_span}>that work.</span>
         <p className={styles.hero_para1}>
           Frontend development and design rooted in clarity -
         </p>
